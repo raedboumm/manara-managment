@@ -23,7 +23,7 @@ const Login = () => {
         {/* Logo and Title */}
         <div className="login-header">
           <div className="logo-circle">
-            <span className="logo-text">المنار</span>
+            <img src="/image/logo-manar.png" alt="Al Manar Logo" className="logo-image" />
           </div>
           <h1 className="login-title">Al Manar Management System</h1>
           <p className="login-subtitle">Premium Umrah Group Management</p>
