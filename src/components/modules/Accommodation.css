@@ -1,0 +1,153 @@
+/* Accommodation Module Styles */
+
+.accommodation-form {
+  margin-top: var(--spacing-lg);
+}
+
+.duration-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: var(--off-white);
+  border: 2px solid var(--metallic-gold);
+  border-radius: var(--radius-sm);
+  min-height: 48px;
+}
+
+.duration-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--emerald-green);
+  font-family: 'Playfair Display', serif;
+}
+
+.duration-label {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Accommodations List */
+.accommodations-list {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 2px solid var(--gold-light);
+}
+
+.accommodations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.accommodation-card {
+  background: var(--pure-white);
+  border: 2px solid var(--metallic-gold);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.accommodation-card:hover {
+  box-shadow: var(--shadow-gold-glow);
+  transform: translateY(-4px);
+}
+
+.accommodation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+.city-badge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.city-badge[data-city="Makkah"] {
+  background: var(--emerald-green);
+  color: var(--pure-white);
+}
+
+.city-badge[data-city="Madinah"] {
+  background: var(--metallic-gold);
+  color: var(--pure-white);
+}
+
+.hotel-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--charcoal-black);
+  margin-bottom: var(--spacing-md);
+  font-family: 'Playfair Display', serif;
+}
+
+.dates-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  background: var(--off-white);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.date-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.date-label {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.date-value {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--charcoal-black);
+}
+
+.date-separator {
+  font-size: 1.5rem;
+  color: var(--metallic-gold);
+}
+
+.duration-badge {
+  text-align: center;
+  padding: 8px;
+  background: linear-gradient(135deg, var(--emerald-green), var(--emerald-green-light));
+  color: var(--pure-white);
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .accommodations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dates-info {
+    flex-direction: column;
+  }
+
+  .date-separator {
+    transform: rotate(90deg);
+  }
+}

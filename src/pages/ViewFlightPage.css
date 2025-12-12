@@ -1,0 +1,161 @@
+/* View Flight Page Additional Styles */
+
+.view-section {
+  padding: 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #AD8C52;
+  border: 1px solid #AD8C52;
+}
+
+.view-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.view-flight-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.view-status-badge {
+  padding: 6px 16px;
+  background: rgb(9, 114, 167);
+  color: white;
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.view-airline {
+  font-size: 1.125rem;
+  opacity: 0.95;
+  font-weight: 500;
+}
+
+.form-input-readonly {
+  width: 100%;
+  padding: 0.995rem 1.2rem;
+  background: #F9FAFB;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #1F2937;
+  font-weight: 500;
+}
+
+.group-badge-view {
+  display: inline-block;
+  padding: 1px 8px  ;
+  background: #FEF3C7;
+  color: #92400E;
+  border-radius: 8px;
+  font-weight: 600;
+  border: 1px solid #F59E0B;
+}
+
+.view-route-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 2.5rem 0;
+  padding: 2rem;
+  background: #FAFAF9;
+  border-radius: 16px;
+  border: 2px solid #E7E5E4;
+}
+
+.view-route-box {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.route-icon-view {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8B5A2B 0%, #A0785A 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(139, 90, 43, 0.3);
+}
+
+.route-icon-view svg {
+  color: white;
+}
+
+.arrival-icon-view {
+  background: linear-gradient(135deg, #D2691E 0%, #CD853F 100%);
+  box-shadow: 0 4px 12px rgba(210, 105, 30, 0.3);
+}
+
+.route-label-view {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #78716C;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.route-location-view {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1C1917;
+  margin-bottom: 0.25rem;
+}
+
+.route-time-view {
+  font-size: 1rem;
+  color: #57534E;
+  font-weight: 600;
+}
+
+.view-route-arrow {
+  color: #8B5A2B;
+  transform: rotate(90deg);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: rotate(90deg) scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: rotate(90deg) scale(1.1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .view-route-section {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .view-route-arrow {
+    transform: rotate(180deg);
+  }
+
+  .view-flight-number {
+    font-size: 2rem;
+  }
+
+  .view-route-box {
+    width: 100%;
+  }
+}

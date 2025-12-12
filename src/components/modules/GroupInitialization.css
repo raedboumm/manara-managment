@@ -1,0 +1,478 @@
+/* Group Initialization Module Styles */
+
+.group-initialization-container,
+.group-initialization-page {
+  padding: 5rem 10rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #FAFAFA;
+  min-height: 100vh;
+}
+
+.group-init-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #F1F5F9;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #E5E7EB;
+}
+
+.card-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+}
+
+.card-subtitle {
+  font-size: 0.938rem;
+  color: #ffffff;
+  margin: 0;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-button:hover {
+  scale: 1.2;
+  transform: translateX(-2px);
+}
+
+.module-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Back Button on Top */
+.btn-back-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  color: #374151;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 1.5rem;
+  margin-top: 1.9rem;
+}
+
+.btn-back-top:hover {
+  background: #F9FAFB;
+  border-color: #AD8C52;
+  color: #AD8C52;
+  transform: translateX(-2px);
+}
+
+.btn-back-top svg {
+  flex-shrink: 0;
+}
+
+.step-description {
+  color: #6B7280;
+  font-size: 0.938rem;
+  margin-top: 0.5rem;
+}
+
+/* Page Header for Hotel Pages */
+.group-initialization-page .page-header {
+  margin-bottom: 2.5rem;
+}
+
+.group-initialization-page .page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0D9488;
+  margin: 0 0 0.5rem 0;
+}
+
+.group-initialization-page .page-header p {
+  color: #6B7280;
+  font-size: 0.938rem;
+  margin: 0;
+}
+
+.group-initialization-page > .back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  color: #374151;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 1.5rem;
+}
+
+.group-initialization-page > .back-button:hover {
+  background: #F9FAFB;
+  border-color: #0D9488;
+  color: #0D9488;
+  transform: translateX(-2px);
+}
+
+.luxury-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border: 1px solid #F0F0F0;
+}
+
+.luxury-card-header {
+  margin-bottom: 2rem;
+}
+
+.luxury-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0;
+}
+
+.pattern-background {
+  background: white;
+}
+
+.group-form {
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #0D9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.required {
+  color: #DC2626;
+  margin-left: 4px;
+}
+
+/* Financial Section */
+.financial-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #F9FAFB;
+  border-radius: 12px;
+  border: 2px solid #E5E7EB;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  color: #0D9488;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.gold-icon {
+  font-size: 1.5rem;
+}
+
+.with-currency {
+  padding-right: 3rem;
+}
+
+.currency-label {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9CA3AF;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+/* Currency Input */
+.currency-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.currency-symbol {
+  position: absolute;
+  left: 16px;
+  font-weight: 700;
+  color: var(--emerald-green);
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.form-input.with-currency {
+  padding-left: 52px;
+}
+
+/* Profit Display */
+.profit-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.profit-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid #E5E7EB;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.profit-label {
+  font-size: 0.875rem;
+  color: #9CA3AF;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.profit-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+/* Form Section for Hotel Pages */
+.group-initialization-page .form-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border: 1px solid #F1F5F9;
+}
+
+.group-initialization-page .form-section .section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  color: #8B5A2B;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.group-initialization-page .form-section .section-title svg {
+  width: 24px;
+  height: 24px;
+  color: #8B5A2B;
+}
+
+.group-initialization-page .group-form {
+  max-width: 100%;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #E5E7EB;
+}
+
+.btn-submit,
+.btn-submit-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0D9488;
+  color: white;
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.938rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex: 1;
+  max-width: 300px;
+}
+
+.btn-submit:hover,
+.btn-submit-form:hover {
+  background: #0A7A6F;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
+}
+
+/* Brown theme buttons for hotel pages */
+.group-initialization-page .btn-submit {
+  background: linear-gradient(135deg, #8B5A2B 0%, #CD853F 100%);
+}
+
+.group-initialization-page .btn-submit:hover {
+  background: linear-gradient(135deg, #704822 0%, #B8732F 100%);
+  box-shadow: 0 4px 12px rgba(139, 90, 43, 0.3);
+}
+
+.btn-cancel,
+.btn-cancel-form {
+  background: white;
+  color: #374151;
+  padding: 0.875rem 2rem;
+  border: 2px solid #E5E7EB;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.938rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover,
+.btn-cancel-form:hover {
+  background: #F9FAFB;
+  border-color: #9CA3AF;
+}
+
+/* Toast Notification */
+.toast-notification {
+  position: fixed;
+  bottom: 2rem;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-left: 4px solid #0D9488;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  z-index: 9999;
+  animation: slideIn 0.3s ease-out;
+}
+
+.toast-notification svg {
+  color: #0D9488;
+  flex-shrink: 0;
+}
+
+.toast-notification span {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1F2937;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .module-container {
+    padding: var(--spacing-sm);
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .profit-display {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    justify-content: stretch;
+  }
+
+  .btn-large {
+    width: 100%;
+  }
+
+  .toast-notification {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
+}
+
+/* Duration Display for Hotel Pages */
+.group-initialization-page .duration-display {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, rgba(139, 90, 43, 0.1) 0%, rgba(205, 133, 63, 0.1) 100%);
+  border: 2px solid #CD853F;
+  border-radius: 12px;
+  margin-top: 1rem;
+}
+
+.group-initialization-page .duration-display svg {
+  color: #8B5A2B;
+}
+
+.group-initialization-page .duration-display span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+}

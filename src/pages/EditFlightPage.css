@@ -1,0 +1,40 @@
+/* Edit Flight Page Styles */
+.btn-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #8B7042 0%, #C9A96E 100%);
+  color: white;
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.938rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-submit:hover {
+  background: linear-gradient(135deg, #6E5833 0%, #AD8C52 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(173, 140, 82, 0.4);
+}
+
+.btn-cancel {
+  background: white;
+  color: #374151;
+  padding: 0.875rem 2rem;
+  border: 2px solid #E5E7EB;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.938rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #FEF3E2;
+  border-color: #AD8C52;
+  color: #8B7042;
+}

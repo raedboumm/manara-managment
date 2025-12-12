@@ -1,0 +1,606 @@
+.room-management-page {
+  padding: 2rem;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fefdfb 0%, #f9f7f3 100%);
+}
+
+/* Breadcrumb */
+.room-management-page .breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.room-management-page .breadcrumb a {
+  color: #6B7280;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.room-management-page .breadcrumb a:hover {
+  color: #AD8C52;
+}
+
+.room-management-page .breadcrumb .separator {
+  color: #D1D5DB;
+  user-select: none;
+}
+
+.room-management-page .breadcrumb span:last-child {
+  color: #AD8C52;
+  font-weight: 600;
+}
+
+/* Page Header */
+.room-management-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.room-management-page .page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 0.5rem 0;
+}
+
+.room-management-page .subtitle {
+  font-size: 1rem;
+  color: #6B7280;
+  margin: 0;
+}
+
+.btn-create-room {
+  background: #AD8C52;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s;
+}
+
+.btn-create-room:hover {
+  background: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(173, 140, 82, 0.3);
+}
+
+/* Room Statistics Grid */
+.room-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: 0 2px 8px rgba(173, 140, 82, 0.1);
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(173, 140, 82, 0.2);
+  border-color: rgba(173, 140, 82, 0.3);
+}
+
+.stat-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-dbl .stat-icon {
+  background: linear-gradient(135deg, #AD8C52 0%, #C9A96E 100%);
+  color: white;
+}
+
+.stat-trp .stat-icon {
+  background: linear-gradient(135deg, #8B6F3F 0%, #AD8C52 100%);
+  color: white;
+}
+
+.stat-quad .stat-icon {
+  background: linear-gradient(135deg, #D4AF6A 0%, #C9A96E 100%);
+  color: white;
+}
+
+.stat-quint .stat-icon {
+  background: linear-gradient(135deg, #AD8C52 0%, #8B6F3F 100%);
+  color: white;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #6B7280;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.stat-description {
+  font-size: 0.875rem;
+  color: #9CA3AF;
+  margin-top: 0.25rem;
+}
+
+/* Main Content Area */
+.room-management-content {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Unassigned Passengers Section */
+.unassigned-section {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(173, 140, 82, 0.1);
+  border: 2px solid rgba(173, 140, 82, 0.2);
+  max-height: calc(100vh - 400px);
+  display: flex;
+  flex-direction: column;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid rgba(173, 140, 82, 0.1);
+}
+
+.section-header h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.section-header h2 svg {
+  stroke: #AD8C52;
+}
+
+.passenger-count,
+.room-count {
+  background: linear-gradient(135deg, #AD8C52, #C9A96E);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+/* Passengers Pool */
+.passengers-pool {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.passengers-pool::-webkit-scrollbar {
+  width: 6px;
+}
+
+.passengers-pool::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.passengers-pool::-webkit-scrollbar-thumb {
+  background: #AD8C52;
+  border-radius: 10px;
+}
+
+.empty-pool {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #9CA3AF;
+}
+
+.empty-pool svg {
+  stroke: #10B981;
+  margin-bottom: 1rem;
+}
+
+.empty-pool p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+/* Passenger Card (Draggable) */
+.passenger-card {
+  background: linear-gradient(145deg, #ffffff 0%, #fefdfb 100%);
+  border: 2px solid rgba(173, 140, 82, 0.2);
+  border-radius: 8px;
+  padding: 0.875rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: grab;
+  transition: all 0.2s;
+}
+
+.passenger-card:hover {
+  border-color: #AD8C52;
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(173, 140, 82, 0.2);
+}
+
+.passenger-card.draggable:active {
+  cursor: grabbing;
+  opacity: 0.6;
+  transform: scale(0.95);
+}
+
+.passenger-card-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #AD8C52, #C9A96E);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.passenger-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.passenger-card-name {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 0.25rem;
+}
+
+.passenger-card-meta {
+  font-size: 0.8125rem;
+  color: #6B7280;
+}
+
+/* Rooms Grid Section */
+.rooms-grid-section {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(173, 140, 82, 0.1);
+  border: 2px solid rgba(173, 140, 82, 0.15);
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+  max-height: calc(100vh - 400px);
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.rooms-grid::-webkit-scrollbar {
+  width: 6px;
+}
+
+.rooms-grid::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.rooms-grid::-webkit-scrollbar-thumb {
+  background: #AD8C52;
+  border-radius: 10px;
+}
+
+.empty-rooms {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  text-align: center;
+  color: #9CA3AF;
+}
+
+.empty-rooms svg {
+  stroke: #AD8C52;
+  margin-bottom: 1.5rem;
+}
+
+.empty-rooms h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  color: #374151;
+}
+
+.empty-rooms p {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+/* Room Drop Zone */
+.room-drop-zone {
+  background: linear-gradient(145deg, #ffffff 0%, #fefdfb 100%);
+  border: 2px dashed rgba(173, 140, 82, 0.3);
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 200px;
+  transition: all 0.3s;
+}
+
+.room-drop-zone:hover {
+  border-color: #AD8C52;
+  box-shadow: 0 4px 12px rgba(173, 140, 82, 0.15);
+}
+
+.room-drop-zone.drag-over {
+  border-color: #AD8C52;
+  border-style: solid;
+  background: linear-gradient(145deg, #fef9f2 0%, #fdf6ed 100%);
+  box-shadow: 0 8px 24px rgba(173, 140, 82, 0.25);
+  transform: scale(1.02);
+}
+
+.room-drop-zone.empty-room {
+  border-style: dashed;
+}
+
+/* Room Header */
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.875rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid rgba(173, 140, 82, 0.1);
+}
+
+.room-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.room-title svg {
+  stroke: #AD8C52;
+}
+
+.room-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.room-type-badge {
+  background: linear-gradient(135deg, #AD8C52, #C9A96E);
+  color: white;
+  padding: 0.25rem 0.625rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.btn-delete-room {
+  background: transparent;
+  border: none;
+  padding: 0.375rem;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-delete-room:hover {
+  background: #FEE2E2;
+}
+
+.btn-delete-room svg {
+  stroke: #DC2626;
+}
+
+/* Room Reservation */
+.room-reservation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 0.875rem;
+  background: linear-gradient(135deg, rgba(173, 140, 82, 0.1), rgba(201, 169, 110, 0.1));
+  border-radius: 8px;
+  margin-bottom: 0.875rem;
+  font-size: 0.875rem;
+  color: #6B7280;
+  border: 1px solid rgba(173, 140, 82, 0.2);
+}
+
+.room-reservation svg {
+  stroke: #AD8C52;
+  flex-shrink: 0;
+}
+
+.room-reservation span {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Room Passengers Area */
+.room-passengers {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  min-height: 120px;
+}
+
+.drop-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #9CA3AF;
+  border: 2px dashed rgba(173, 140, 82, 0.2);
+  border-radius: 8px;
+}
+
+.drop-placeholder svg {
+  stroke: #AD8C52;
+  margin-bottom: 0.75rem;
+  opacity: 0.5;
+}
+
+.drop-placeholder p {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Room Passenger Card */
+.room-passenger-card {
+  background: linear-gradient(145deg, #ffffff 0%, #fefdfb 100%);
+  border: 1px solid rgba(173, 140, 82, 0.2);
+  border-radius: 8px;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  cursor: grab;
+  transition: all 0.2s;
+}
+
+.room-passenger-card:hover {
+  border-color: #AD8C52;
+  box-shadow: 0 2px 8px rgba(173, 140, 82, 0.15);
+  transform: translateY(-2px);
+}
+
+.room-passenger-card:active {
+  cursor: grabbing;
+  opacity: 0.7;
+}
+
+.room-passenger-card .passenger-card-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+}
+
+.room-passenger-card .passenger-card-name {
+  font-size: 0.875rem;
+}
+
+.room-passenger-card .passenger-card-meta {
+  font-size: 0.75rem;
+}
+
+.btn-remove-passenger {
+  background: transparent;
+  border: none;
+  padding: 0.25rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  opacity: 0;
+}
+
+.room-passenger-card:hover .btn-remove-passenger {
+  opacity: 1;
+}
+
+.btn-remove-passenger:hover {
+  background: #FEE2E2;
+}
+
+.btn-remove-passenger svg {
+  stroke: #DC2626;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .room-management-content {
+    grid-template-columns: 1fr;
+  }
+
+  .unassigned-section {
+    max-height: 300px;
+  }
+
+  .rooms-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .room-management-page {
+    padding: 1rem;
+  }
+
+  .room-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .rooms-grid {
+    grid-template-columns: 1fr;
+  }
+}

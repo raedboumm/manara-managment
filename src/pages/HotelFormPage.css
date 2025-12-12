@@ -1,0 +1,312 @@
+/* Add/Edit Hotel Page Styles */
+
+.group-initialization-page {
+  padding: 5rem 10rem;
+  min-height: 100vh;
+  background: #FAFAFA;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Breadcrumb Navigation */
+.group-initialization-page .breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+}
+
+.group-initialization-page .breadcrumb a {
+  color: #6B7280;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.group-initialization-page .breadcrumb a:hover {
+  color: #0D9488;
+}
+
+.group-initialization-page .breadcrumb .separator {
+  color: #D1D5DB;
+  font-size: 1rem;
+  user-select: none;
+}
+
+.group-initialization-page .breadcrumb .current {
+  color: #0D9488;
+  font-weight: 600;
+}
+
+/* Page Header */
+.group-initialization-page .page-header {
+  margin-bottom: 2.5rem;
+}
+
+.group-initialization-page .page-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0D9488;
+  margin: 0 0 0.5rem 0;
+}
+
+.group-initialization-page .page-header p {
+  color: #6B7280;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Form Container */
+.group-initialization-page .group-form {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #F3F4F6;
+}
+
+/* Form Sections */
+.group-initialization-page .form-section {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.group-initialization-page .form-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.group-initialization-page .section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0D9488;
+  margin: 0 0 1.5rem 0;
+}
+
+.group-initialization-page .section-title svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Form Groups */
+.group-initialization-page .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.group-initialization-page .form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.group-initialization-page .form-input,
+.group-initialization-page .form-select {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: white;
+}
+
+.group-initialization-page .form-input:focus,
+.group-initialization-page .form-select:focus {
+  outline: none;
+  border-color: #0D9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.1);
+}
+
+/* Form Row */
+.group-initialization-page .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* Duration Display */
+.group-initialization-page .duration-display {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, rgba(13, 148, 136, 0.1) 0%, rgba(13, 148, 136, 0.05) 100%);
+  border: 2px solid #0D9488;
+  border-radius: 12px;
+  margin-top: 1rem;
+}
+
+.group-initialization-page .duration-display svg {
+  color: #0D9488;
+}
+
+.group-initialization-page .duration-display span {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+/* Form Actions */
+.group-initialization-page .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 0;
+  padding-top: 2rem;
+  border-top: 1px solid #E5E7EB;
+}
+
+.group-initialization-page .btn-cancel {
+  background: white;
+  color: #374151;
+  padding: 0.875rem 2rem;
+  border: 2px solid #E5E7EB;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.938rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.group-initialization-page .btn-cancel:hover {
+  background: #F9FAFB;
+  border-color: #9CA3AF;
+}
+
+.group-initialization-page .btn-submit {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0D9488;
+  color: white;
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.938rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.group-initialization-page .btn-submit:hover {
+  background: #0A7A6F;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.3);
+}
+
+/* Success/Error Modal */
+.group-initialization-page .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.group-initialization-page .modal-content-small {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.group-initialization-page .modal-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+
+.group-initialization-page .modal-icon.success {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  color: white;
+}
+
+.group-initialization-page .modal-icon.error {
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+  color: white;
+}
+
+.group-initialization-page .modal-message {
+  font-size: 1.125rem;
+  color: #1F2937;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.6;
+}
+
+.group-initialization-page .btn-modal-ok {
+  padding: 0.75rem 2rem;
+  background: #0D9488;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.group-initialization-page .btn-modal-ok:hover {
+  background: #0A7A6F;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .group-initialization-page {
+    padding: 3rem 5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .group-initialization-page {
+    padding: 2rem 1.5rem;
+  }
+
+  .group-initialization-page .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .group-initialization-page .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .group-initialization-page .btn-cancel,
+  .group-initialization-page .btn-submit {
+    width: 100%;
+    justify-content: center;
+  }
+}

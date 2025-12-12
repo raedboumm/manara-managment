@@ -1,0 +1,199 @@
+/* Flight Timeline Styles */
+
+.flight-form {
+  margin-top: var(--spacing-lg);
+}
+
+/* Timeline Visualization */
+.timeline-section {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 2px solid var(--gold-light);
+}
+
+.timeline-container {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  background: var(--off-white);
+  border-radius: var(--radius-md);
+  position: relative;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  position: relative;
+}
+
+.timeline-date {
+  min-width: 120px;
+  font-weight: 700;
+  color: var(--emerald-green);
+  font-size: 0.95rem;
+  padding-top: 12px;
+  text-align: right;
+}
+
+.timeline-card {
+  flex: 1;
+  background: var(--pure-white);
+  border: 2px solid var(--metallic-gold);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+}
+
+.timeline-card:hover {
+  box-shadow: var(--shadow-gold-glow);
+  transform: translateX(5px);
+}
+
+.flight-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--gold-light);
+}
+
+.flight-number {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--emerald-green);
+  font-family: 'Courier New', monospace;
+}
+
+.airline-name {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.btn-delete-timeline {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.btn-delete-timeline:hover {
+  transform: scale(1.2);
+}
+
+/* Flight Route Visualization */
+.flight-route {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm) 0;
+}
+
+.route-point {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.route-icon {
+  font-size: 2rem;
+}
+
+.route-info {
+  flex: 1;
+}
+
+.route-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-light);
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.route-location {
+  font-weight: 700;
+  color: var(--charcoal-black);
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.route-time {
+  font-size: 1.1rem;
+  color: var(--emerald-green);
+  font-weight: 600;
+  font-family: 'Courier New', monospace;
+}
+
+/* Route Line */
+.route-line {
+  position: relative;
+  flex: 0 0 80px;
+  height: 2px;
+  background: linear-gradient(to right, var(--emerald-green), var(--metallic-gold));
+  margin: 0 var(--spacing-sm);
+}
+
+.plane-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  animation: fly 2s ease-in-out infinite;
+}
+
+@keyframes fly {
+  0%, 100% { transform: translate(-50%, -50%); }
+  50% { transform: translate(-50%, -60%); }
+}
+
+.timeline-connector {
+  position: absolute;
+  left: 120px;
+  top: 100%;
+  width: 2px;
+  height: var(--spacing-lg);
+  background: linear-gradient(to bottom, var(--metallic-gold), transparent);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .timeline-item {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+
+  .timeline-date {
+    text-align: left;
+    min-width: auto;
+  }
+
+  .flight-route {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+
+  .route-line {
+    width: 2px;
+    height: 40px;
+    flex: 0 0 40px;
+  }
+
+  .plane-icon {
+    animation: flyVertical 2s ease-in-out infinite;
+  }
+
+  @keyframes flyVertical {
+    0%, 100% { transform: translate(-50%, -50%) rotate(90deg); }
+    50% { transform: translate(-70%, -50%) rotate(90deg); }
+  }
+
+  .timeline-connector {
+    left: 20px;
+  }
+}
